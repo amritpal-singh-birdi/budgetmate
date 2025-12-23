@@ -1,0 +1,13 @@
+package com.amritpalsingh.budgetmate;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class BudgetmateApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
